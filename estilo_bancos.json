@@ -1,0 +1,68 @@
+{
+  "BP PICHINCHA": {
+    "nombre": "Banco Pichincha",
+    "color": "#EAB923",
+    "texto": "#0B0D10",
+    "logo": "pichincha.png"
+  },
+  "BP GUAYAQUIL": {
+    "nombre": "Banco Guayaquil",
+    "color": "#C21868",
+    "texto": "#FFFFFF",
+    "logo": "guayaquil.png"
+  },
+  "BP AUSTRO": {
+    "nombre": "Banco del Austro",
+    "color": "#BE262D",
+    "texto": "#FFFFFF",
+    "logo": "austro.png"
+  },
+  "BP LOJA": {
+    "nombre": "Banco de Loja",
+    "color": "#68A823",
+    "texto": "#FFFFFF",
+    "logo": "loja.png"
+  },
+  "BP PACIFICO": {
+    "nombre": "Banco del Pacífico",
+    "color": "#0C3B70",
+    "texto": "#FFFFFF",
+    "logo": "pacifico.png"
+  },
+  "BP INTERNACIONAL": {
+    "nombre": "Banco Internacional",
+    "color": "#DF6824",
+    "texto": "#FFFFFF",
+    "logo": "internacional.png"
+  },
+  "BP PRODUBANCO": {
+    "nombre": "Produbanco",
+    "color": "#115A39",
+    "texto": "#FFFFFF",
+    "logo": "produbanco.png"
+  },
+  "BP BOLIVARIANO": {
+    "nombre": "Banco Bolivariano",
+    "color": "#0C7B88",
+    "texto": "#FFFFFF",
+    "logo": "bolivariano.png"
+  },
+  "BP MACHALA": {
+    "nombre": "Banco de Machala",
+    "color": "#2D593B",
+    "texto": "#FFFFFF",
+    "logo": "machala.png"
+  },
+  "BP BANCO  DESARROLLO DE LOS PUEBLOS  S.A., CODESARROLLO": {
+    "nombre": "Codesarrollo",
+    "color": "#1B5BA8",
+    "texto": "#FFFFFF",
+    "logo": "codesarrollo.png"
+  },
+  "BP VISIONFUND ECUADOR S.A.": {
+    "nombre": "VisionFund",
+    "color": "#E35314",
+    "texto": "#FFFFFF",
+    "logo": "visionfund.png"
+  }
+}

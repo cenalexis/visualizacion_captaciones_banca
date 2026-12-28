@@ -1,0 +1,9 @@
+# Borradores locales y temporales
+_borradores/
+resultado_query.csv
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+~$*.xlsx
+.DS_Store
+Thumbs.db
